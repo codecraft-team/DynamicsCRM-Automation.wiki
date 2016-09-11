@@ -41,4 +41,5 @@ The library is intended for the following audiences:
 - Developers, who want to contribute in the project.
 
 Test Image link
-![Install](images/InstallModulePowerShellGetRequiresNugetMessage.png)
+
+[[images/InstallModulePowerShellGetRequiresNugetMessage.png]]
