@@ -39,3 +39,7 @@ The library is intended for the following audiences:
 - Dynamics CRM Consultants, who focus on business requirements and may don't have any development knowledge, but want to learn to use the library.
 - Dynamics CRM Developers, who want to use or reuse the library.
 - Developers, who want to contribute in the project.
+
+Test Image link
+
+[[images/InstallModulePowerShellGetRequiresNugetMessage.png]]
